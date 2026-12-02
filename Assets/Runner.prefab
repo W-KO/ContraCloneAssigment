@@ -126,6 +126,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RunnerController
   movescript: {fileID: 8769563436430008791}
   groundcheck: {fileID: 8898981096032265402}
+  player: {fileID: 0}
 --- !u!50 &8472699263959455291
 Rigidbody2D:
   serializedVersion: 5
@@ -202,9 +203,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 502ab14d58eea7b49a5ccc1b2cff7cdd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CharacterMovement
-  speed: 0
+  speed: 7
   moveValue: {x: 0, y: 0}
   jumpHeight: 0
+  sprite: {fileID: 5421477533800983447}
 --- !u!61 &8898981096032265402
 BoxCollider2D:
   m_ObjectHideFlags: 0

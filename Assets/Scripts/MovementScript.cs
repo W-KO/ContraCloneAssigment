@@ -10,19 +10,21 @@ public class CharacterMovement : MonoBehaviour
     Rigidbody2D rb;
 
     bool isOnGround;
-    public float speed;
+    public float speed = 9.0f;
 
     // These variables are to hold the Action references
 
     public Vector2 moveValue;
     bool jumpRequested;
     public int jumpHeight;
+
+    public SpriteRenderer sprite;
     
 
     private void Start()
     {
         rb = GetComponent<Rigidbody2D>();
-        speed = 9.0f;
+        //speed = 9.0f;
         jumpHeight = 12;
     }
 
@@ -40,9 +42,9 @@ public class CharacterMovement : MonoBehaviour
             jump();
             
         }
-
+        sprite.flipX = moveValue.x < 0;
         // your movement code here
-        rb.linearVelocityX = (moveValue.x * speed);
+        rb.linearVelocityX = (moveValue.x * speed);     
     }
 
 
